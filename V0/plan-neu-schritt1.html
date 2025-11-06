@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <title>Web-Anwendung</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assets/CSS/styles.css">
+    <link rel="stylesheet" href="Assets/CSS/grid.css">
+</head>
+
+<body id="layout">
+
+    <header>
+        <img src="../Assets/UNI.jpg" alt="Universität Logo" id="logo">
+        <h1>Eingabe weiterer Daten und Auswahl der Kurse</h1>
+    </header>
+
+    <nav>
+        <div id="navflex">
+            <a href="index.html">Stundenpläne</a> |
+            <a href="Plan.html"> WI - Plan</a> |
+            <a href="kurs.html"> Web-Technologie kurs</a> |
+            <a href="plan-neu-schritt1.html">Semesterplan erstellen</a>
+        </div>
+    </nav>
+
+    <main>
+
+
+        <form action="plan-neu-schritt2.html" method="post">
+            <fieldset>
+                <legend> <span class="fett"> <label for="studiengang">Studiengangauswahl:</label></span></legend>
+                <select name="studiengang" id="studiengang">
+
+                    <option value="pi">Praktische Informatik</option>
+                    <option value="ti">Technische Informatik</option>
+                    <option value="ds">Data Science</option>
+                    <option value="mi">Medizinische Informatik</option>
+                    <option value="mi-dual">Medizinische Informatik Dual</option>
+                    <option value="sst-dual">SST dual (Softwaretechnik)</option>
+                    <option value="sst-dual">SST dual (Systemtechnik)</option>
+                    <option value="info-dual-swt">Informatik dual (Softwaretechnik)</option>
+                    <option value="info-dual-netz">Informatik dual (Netztechnik und Systemintegration)</option>
+                    <option value="wi">Wirtschaftsinformatik</option>
+
+                </select>
+
+                <button type="submit"> <b>Weiter</b> </button>
+
+
+
+            </fieldset>
+        </form>
+
+    </main>
+
+    <aside>
+
+        <ul>
+
+            <li>
+                <p> <time datetime="2025-05-22">22.05.2025</time>: Die Vorlesung zu "Web-Technologie" findet am
+                    kommenden Mittwoch abweichend in der Westfalenhalle 1 Statt </p>
+            </li>
+            <li>
+                <p> <time datetime="2025-04-16">16.04.2025</time>: Die Veranstaltung "Lineare Algebra" muss in
+                    dieser
+                    Woche leider aus Krankheitsbedingung entfallen</p>
+            </li>
+        </ul>
+    </aside>
+    <footer>
+        &copy; by WebTech Inc.
+    </footer>
+</body>
+
+</html>

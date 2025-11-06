@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assets/CSS/styles.css">
+    <link rel="stylesheet" href="Assets/CSS/flexbox.css">
+    <title>Web-Anwendung</title>
+</head>
+
+<body id="layout">
+
+
+    <div id="headernav">
+        <header>
+            <img src="../Assets/UNI.jpg" alt="Universität Logo" id="logo">
+            <h1>Eingabe weiterer Daten und Auswahl der Kurse</h1>
+        </header>
+
+        <nav>
+
+            <div id="navflex">
+                <a href="index.html">Stundenpläne</a> |
+                <a href="Plan.html"> WI - Plan</a> |
+                <a href="kurs.html"> Web-Technologie kurs</a> |
+                <a href="plan-neu-schritt1.html">Semesterplan erstellen</a>
+            </div>
+        </nav>
+    </div>
+
+
+    <div id="mainaside">
+        <main>
+
+            <h2>Meine Semesterpläne </h2>
+            <label>Pläne gruppierung nach
+
+                <select name="planauswahl" id="planauswahl">
+                    <option value="semester" selected>Semester</option>
+                    <option value="studiengang">Studiengang</option>
+                </select>
+            </label>
+
+            <section>
+
+                <h2>Winter Semester 24/25</h2>
+
+                <ul>
+                    <li>
+                        <p> <a href="plan.html">WI-Plan</a> (5 Kurse - 10 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">PI-Plan</a> (7 Kurse - 13 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">TI-Plan</a> (3 Kurse - 7 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">MI-Plan</a> (4 Kurse - 8 Stunden)</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Sommer Semester 25</h2>
+
+                <ul>
+
+                    <li>
+                        <p><a href="plan.html">WI-Plan</a> (6 Kurse - 12 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">PI-Plan</a> (7 Kurse - 11 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">TI-Plan</a> (5 Kurse - 7 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">MI-Plan</a> (4 Kurse - 8 Stunden)</p>
+                    </li>
+                </ul>
+
+            </section>
+
+            <section>
+                <h2>Winter Semester 25/26</h2>
+                <ul>
+
+                    <li>
+                        <p><a href="plan.html">WI-Plan</a> (6 Kurse - 12 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">PI-Plan</a> (7 Kurse - 11 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">TI-Plan</a> (5 Kurse - 7 Stunden)</p>
+                    </li>
+                    <li>
+                        <p><a href="plan.html">MI-Plan</a> (4 Kurse - 8 Stunden)</p>
+                    </li>
+                </ul>
+            </section>
+
+        </main>
+
+
+
+        <aside>
+
+            <ul>
+
+                <li>
+                    <p> <time datetime="2025-05-22">22.05.2025</time>: Die Vorlesung zu "Web-Technologie" findet am
+                        kommenden Mittwoch abweichend in der Westfalenhalle 1 Statt </p>
+                </li>
+                <li>
+                    <p> <time datetime="2025-04-16">16.04.2025</time>: Die Veranstaltung "Lineare Algebra" muss in
+                        dieser
+                        Woche leider aus Krankheitsbedingung entfallen</p>
+                </li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        &copy; by WebTech Inc.
+    </footer>
+
+    <script src="Assets/js/script.js"></script>
+    <script src="Assets/js/index.js"></script>
+</body>
+
+</html>

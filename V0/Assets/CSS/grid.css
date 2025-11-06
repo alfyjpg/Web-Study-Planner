@@ -1,0 +1,115 @@
+header {
+
+    grid-area: head;
+}
+
+nav {
+    grid-area: navi;
+    margin-left: 3px;
+}
+
+main {
+    grid-area: haupt;
+    margin-right: 5px;
+    /* height: 140%; */
+}
+
+aside {
+    grid-area: aside;
+    /* height: 140%; */
+}
+
+footer {
+    grid-area: foot;
+}
+
+#layout {
+
+    display: grid;
+
+    grid-template-areas:
+        "head navi"
+        "haupt aside"
+        "foot foot";
+
+    grid-template-columns: 65% auto;
+    grid-template-rows: 20% auto;
+}
+
+
+
+body {
+
+    height: 100vh
+}
+
+
+@media screen and (max-width:1024px) {
+
+
+    #layout {
+
+
+
+        grid-template-areas: "head head"
+            "navi navi"
+            "haupt aside"
+            "foot foot";
+
+        grid-template-columns: 75% auto;
+    }
+
+    body {
+
+        background-color: blue;
+    }
+
+}
+
+
+@media screen and (max-width:768px) {
+
+
+    #layout {
+
+        grid-template-areas: "head "
+            "navi "
+            "haupt"
+            "aside"
+            "foot";
+
+        grid-template-columns: auto;
+
+
+    }
+
+    body {
+
+        background-color: red;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+
+    #layout {
+
+        grid-template-areas:
+            "head "
+            "navi "
+            "haupt"
+            "foot";
+
+        grid-template-columns: 100%;
+    }
+
+    aside {
+
+        display: none;
+    }
+
+    body {
+
+        background-color: aquamarine;
+    }
+}

@@ -1,0 +1,129 @@
+#mainaside {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    height: 86%;
+    margin-bottom: 0px;
+}
+
+#mainaside main {
+
+
+    flex-basis: 80%;
+    flex-grow: 4;
+    flex-shrink: 2;
+
+}
+
+#mainaside aside {
+
+    flex-basis: 10%;
+    flex-grow: 2;
+    flex-shrink: 1;
+    margin-left: 4px;
+    margin-right: 4px;
+
+}
+
+
+#layout {
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+}
+
+header {
+
+    float: left;
+}
+
+#headernav {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+nav {
+
+    flex-grow: 4;
+    flex-shrink: 1;
+    margin-left: 2px;
+}
+
+
+
+
+#navflex {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#navflex a {
+
+    flex-basis: auto;
+    flex-grow: 2;
+    flex-shrink: 3;
+}
+
+
+main {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+main section {
+
+    margin: 3px;
+    margin-top: 5px;
+    flex-grow: 1;
+}
+
+@media screen and (max-width: 1024px) {
+
+    #headernav {
+        flex-direction: column;
+    }
+
+    #mainaside {
+
+        height: 73%;
+    }
+}
+
+@media screen and (max-width:768px) {
+
+
+    #mainaside {
+
+        flex-direction: column;
+        height: auto
+
+    }
+
+}
+
+@media screen and (max-width:480px) {
+
+    #mainaside {
+
+        flex-direction: column;
+        height: 70%;
+    }
+
+    #navflex {
+
+        flex-direction: column;
+    }
+
+    aside {
+        display: none;
+    }
+}

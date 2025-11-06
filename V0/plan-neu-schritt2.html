@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <title>Web-Anwendung</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assets/CSS/styles.css">
+    <link rel="stylesheet" href="Assets/CSS/form.css">
+    <link rel="stylesheet" href="Assets/CSS/grid.css">
+</head>
+
+<body id="layout">
+
+    <header>
+        <img src="../Assets/UNI.jpg" alt="Universität Logo" id="logo">
+        <h1>Eingabe weiterer Daten und Auswahl der Kurse</h1>
+    </header>
+
+    <nav>
+        <div id="navflex">
+            <a href="index.html">Stundenpläne</a> |
+            <a href="Plan.html"> WI - Plan</a> |
+            <a href="kurs.html"> Web-Technologie kurs</a> |
+            <a href="plan-neu-schritt1.html">Semesterplan erstellen</a>
+        </div>
+    </nav>
+
+    <main>
+
+
+        <form action="http://edu.inf.fh-dortmund.de/planService/testCreatePlan.php" method="post">
+
+            <!-- <legend class="fett">Weitere Eingabe: </legend> -->
+
+            <fieldset>
+                <p class="formüberschrift">Neue Semesterplan erstellen</p>
+                <fieldset>
+                    <legend class="title">Basis Daten</legend>
+                    <p class="fett">Studiengang: Wirtschaftsinformatik. BPO 2018</p>
+                    <p>
+                        <span class="required"> <label for="name" class="fett ">Name: </label>
+                            <input type="text" name="name" required autofocus maxlength="150" id="name"
+                                placeholder="Sommersemester 2025" class="valid inputarea"
+                                pattern="[a-zA-Z0-9]+( [a-zA-Z0-9]+)*">
+                        </span>
+
+                    </p>
+
+                    <!-- <hr> -->
+
+
+                </fieldset>
+
+                <fieldset class="title">
+                    <legend>Semester</legend>
+                    <span class="fett"> </label>Semester:</span> <br>
+                    <label> <input type="radio" value="Sommersemester" name="semester" checked> Sommersemester
+                    </label>
+
+                    <label><input type="radio" value="Wintersemester" name="semester"> Wintersemester
+                    </label>
+
+
+                    <p> <span class="required">
+                            <label> <span class="fett">Jahr:</span> <input required type="number"
+                                    class="valid inputarea" name="jahr" min="1990" max="2099" placeholder="2025">
+                            </label>
+                        </span>
+                    </p>
+                </fieldset>
+                <!-- <hr> -->
+
+                <!-- <p>Kurse: </p>
+
+                <label> <input type="checkbox" name="kurs[]" value="web-tech"> Web-Tech</label> <br>
+                <label> <input type="checkbox" name="kurs[]" value="marketing"> Marketing</label> <br>
+                <label> <input type="checkbox" name="kurs[]" value="algorithmen und datenstrukturen"> Algorithmen und
+                    Datenstrukturen</label> <br>
+
+                <input type="checkbox" name="kurs[]" value="gpm" id="gpm">
+                <label for="gpm">Geschäftsprozessmanagement</label> <br>
+
+                <input type="checkbox" name="kurs[]" value="logistikmanagement" id="logistik">
+                <label for="logistik">Logisitkmanagement</label> <br>
+
+                <input type="checkbox" name="kurs[]" value="erp1" id="erp1">
+                <label for="erp1">ERP 1</label> <br>
+
+                <p>
+                    <input type="submit" value="Absenden">
+                </p> -->
+
+
+                <fieldset>
+                    <legend class="title">Kurse</legend>
+                    <label> <span class="fett">Kursauwahl:</span>
+                        <br>
+                        <select name="kurse[]" multiple size="7">
+
+                            <option disabled>Bitte Kurse auswählen: </option>
+                            <option value="web-tech">Web-Tech</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="aud">Algorithmen und Datenstrukturen</option>
+                            <option value="gpm">Geschäftsprozessmanagement</option>
+                            <option value="logistik">logistikmanagement</option>
+                            <option value="erp1">ERP 1</option>
+
+                        </select>
+                    </label>
+
+                </fieldset>
+                <input type="submit" value="Absenden">
+
+            </fieldset>
+        </form>
+    </main>
+
+
+    <aside>
+
+        <ul>
+
+            <li>
+                <p> <time datetime="2025-05-22">22.05.2025</time>: Die Vorlesung zu "Web-Technologie" findet am
+                    kommenden Mittwoch abweichend in der Westfalenhalle 1 Statt </p>
+            </li>
+            <li>
+                <p> <time datetime="2025-04-16">16.04.2025</time>: Die Veranstaltung "Lineare Algebra" muss in
+                    dieser
+                    Woche leider aus Krankheitsbedingung entfallen</p>
+            </li>
+        </ul>
+    </aside>
+    <footer>
+        &copy; by WebTech Inc.
+    </footer>
+
+</body>
+
+</html>

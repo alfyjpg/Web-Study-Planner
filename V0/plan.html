@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <title>Web-Anwendung</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assets/CSS/styles.css">
+    <link rel="stylesheet" href="Assets/CSS/grid.css">
+</head>
+
+<body id="layout">
+
+    <header>
+        <img src="../Assets/UNI.jpg" alt="Universität Logo" id="logo">
+        <h1>Eingabe weiterer Daten und Auswahl der Kurse</h1>
+    </header>
+
+
+    <nav>
+        <div id="navflex">
+            <a href="index.html">Stundenpläne</a> |
+            <a href="Plan.html"> WI - Plan</a> |
+            <a href="kurs.html"> Web-Technologie kurs</a> |
+            <a href="plan-neu-schritt1.html">Semesterplan erstellen</a>
+        </div>
+    </nav>
+
+
+    <main>
+
+        <section>
+            <h2>Informationen zum Semesterplan:</h2>
+
+            <p> <span class="fett">Name des Plans:</span> WI-Plan</p>
+            <p> <span class="fett">Studiengang:</span> Wirtschaftsinformatik </p>
+            <p> <span class="fett">Semester:</span> Sommer Semester (SoSe 25) </p>
+
+        </section>
+
+
+        <section>
+
+            <h2>Kurse: </h2>
+
+            <table id="kurstabelle">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+                        <th>Tag</th>
+                        <th>Stunden je Woche</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td> <a href="Kurs.html">Web-Technologie</a></td>
+                        <td>Montag und Mittwoch</td>
+                        <td> 3 Stunden</td>
+
+                    </tr>
+
+                    <tr>
+                        <td> <a href="Kurs.html">Algorithem und Datenstruktur</a> </td>
+                        <td>Dienstag - Mittwoch - Donnerstag </td>
+                        <td> 4 Stunden</td>
+                    </tr>
+
+                    <tr>
+                        <td><a href="Kurs.html">Marketing</a> </td>
+                        <td>Montag und Donnerstag </td>
+                        <td> 3 Stunden</td>
+                    </tr>
+
+                    <tr>
+
+                        <td><a href="Kurs.html">ERP 2</a></td>
+                        <td>Montag und Freitag</td>
+                        <td>4 Stunden</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+
+
+                </tfoot>
+            </table>
+
+        </section>
+
+    </main>
+
+    <aside>
+
+        <ul>
+
+            <li>
+                <p> <time datetime="2025-05-22">22.05.2025</time>: Die Vorlesung zu "Web-Technologie" findet am
+                    kommenden Mittwoch abweichend in der Westfalenhalle 1 Statt </p>
+            </li>
+            <li>
+                <p> <time datetime="2025-04-16">16.04.2025</time>: Die Veranstaltung "Lineare Algebra" muss in
+                    dieser
+                    Woche leider aus Krankheitsbedingung entfallen</p>
+            </li>
+        </ul>
+    </aside>
+
+    <footer>
+        &copy; by WebTech Inc.
+    </footer>
+
+
+</body>
+
+</html>

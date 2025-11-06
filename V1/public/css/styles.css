@@ -1,0 +1,196 @@
+h1,
+h2 {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+    color: rgb(158, 27, 27);
+    background-color: rgb(215, 191, 155);
+    text-align: center;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+h2 {
+
+    margin-top: 5px;
+    margin-bottom: 5px;
+
+}
+
+section {
+
+    background-color: rgb(174, 190, 158);
+    border-radius: 10px;
+    padding-bottom: 2px;
+}
+
+nav,
+aside {
+
+    background-color: aqua;
+    color: darkmagenta;
+    border: 2.5px solid black;
+    padding: 3px;
+    text-align: center;
+
+
+}
+
+nav {
+
+    margin-bottom: 3px;
+    padding: 10px;
+    padding-bottom: 15px;
+    position: sticky;
+    top: 2.5px;
+
+
+
+}
+
+aside {
+    margin-top: 4px;
+}
+
+nav a {
+
+    display: inline-block;
+    text-decoration: none;
+    border: 2px solid black;
+    padding: 2px;
+    border-radius: 10px;
+    background-color: rgb(255, 197, 197);
+    margin: 2px;
+
+
+}
+
+.fett {
+
+    font-weight: bolder;
+}
+
+nav a:hover {
+
+    color: white;
+    background-color: red;
+    font-size: 30px;
+
+}
+
+* {
+
+    font-family: Helvetica, Arial, serif;
+    font-size: 25px;
+}
+
+
+#kurstabelle,
+#kurstabelle th,
+#kurstabelle td {
+
+    border: 3px solid black;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+#kurstabelle thead {
+
+    background-color: rgb(191, 123, 254);
+}
+
+#kurstabelle tbody tr:nth-of-type(even) {
+    background-color: brown;
+}
+
+body {
+
+    background-color: rgb(236, 216, 183);
+    
+
+}
+
+
+
+header,
+nav,
+main,
+aside,
+footer {
+
+    background-color: rgb(139, 153, 238);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-left: 3px;
+    padding-right: 3px;
+    border-radius: 7px;
+
+}
+
+
+section p {
+
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+section li p {
+
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+section li:last-child p:last-child {
+
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+}
+
+footer {
+
+    position: fixed;
+    bottom: 0;
+    right: 0px;
+    left: 0;
+    background-color: rgb(227, 179, 102);
+    text-align: center;
+    max-width: 99%;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    margin: 0 8px;
+
+}
+
+/* Um Footer sticky umzuwandeln */
+
+/* footer {
+
+    position: sticky;
+    background-color: rgb(227, 179, 102);
+    text-align: center;
+    bottom: 0px;
+} */
+
+h1 {
+
+    margin-top: 0px;
+
+
+}
+
+#logo {
+
+    border-radius: 3px;
+    float: left;
+    max-width: 20%;
+    height: auto;
+
+
+}
+
+
+
+fieldset select {
+
+    width: 90%;
+}
